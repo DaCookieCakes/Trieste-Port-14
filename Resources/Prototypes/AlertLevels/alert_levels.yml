@@ -3,6 +3,7 @@
   name: alert-level-green
   announcement: alert-level-green-announcement
   instructions: alert-level-green-instructions
+  sound: /Audio/_TP/Misc/greenalert.ogg # TRIESTE
   color: Green
   emergencyLightColor: LawnGreen
   shuttleTime: 600
