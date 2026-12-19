@@ -1,0 +1,11 @@
+# Air masks
+# Expeditions supply
+- type: !PartialOnly entityTable
+  id: LockerFillParamedic
+  table: !type:AllSelector
+    children:
+    - id: TP14ClothingMaskAir
+    - id: EmergencyBeaconLocator
+    - id: SurvivalKnife
+    - id: OxygenTankFilled
+    - id: NitrogenTankFilled
