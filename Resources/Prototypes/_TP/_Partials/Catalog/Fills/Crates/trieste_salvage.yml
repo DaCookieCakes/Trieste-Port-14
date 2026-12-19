@@ -1,0 +1,43 @@
+# Air masks
+# Rename 'salvage' to 'expeditions'
+- type: !PartialOnly entity
+  id: CrateSalvageEquipment
+  name: expeditions equipment crate
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children: !Clear
+        - id: ClothingOuterHardsuitSalvage
+        - id: TP14ClothingMaskAir
+        - id: OxygenTankFilled
+        - id: FireExtinguisher
+        - id: ClothingShoesBootsMag
+        - id: HandHeldMassScanner
+        - id: Pickaxe
+        - id: Welder
+        - id: Wrench
+        - id: Screwdriver
+        - id: Crowbar
+        - id: Wirecutter
+        - id: ClothingBeltUtility
+        - id: OreBag
+        - id: ClothingBeltSalvageWebbing
+
+# Air masks
+- type: !PartialOnly entity
+  id: CrateSalvageHardsuit
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children: !Clear
+        - id: ClothingOuterHardsuitSalvage
+        - id: TP14ClothingMaskAir
+        - id: OxygenTankFilled
+        - id: NitrogenTankFilled
+
+# Rename 'salvage' to 'expeditions'
+- type: !PartialOnly entity
+  id: CrateSeismicCharge
+  description: Contains 6 seismic charges to be used by expeditions.

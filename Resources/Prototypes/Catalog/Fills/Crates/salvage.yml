@@ -10,7 +10,7 @@
       entity_storage: !type:AllSelector
         children:
         - id: ClothingOuterHardsuitSalvage
-        - id: TP14ClothingMaskAir # Trieste: 'ClothingMaskBreath'
+        - id: ClothingMaskBreath
         - id: OxygenTankFilled
         - id: FireExtinguisher
         - id: ClothingShoesBootsMag
@@ -35,7 +35,7 @@
     containers:
       entity_storage: !type:AllSelector
         children:
-          # Normal (10%)
+        # Normal (10%)
         - id: OxygenTankFilled
           prob: 0.1
         - id: SheetPlasma
@@ -182,7 +182,7 @@
       entity_storage: !type:AllSelector
         children:
         - id: ClothingOuterHardsuitSalvage
-        - id: TP14ClothingMaskAir # Trieste: 'ClothingMaskBreath'
+        - id: ClothingMaskBreath
         - id: OxygenTankFilled
         - id: NitrogenTankFilled
 
