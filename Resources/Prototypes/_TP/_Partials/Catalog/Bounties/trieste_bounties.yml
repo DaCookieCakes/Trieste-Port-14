@@ -1,0 +1,69 @@
+# Prefix to 'SG'
+- type: !PartialOnly cargoBounty
+  id: BountyBaseballBat
+  idPrefix: SG
+
+# Prefix to 'SG'
+- type: !PartialOnly cargoBounty
+  id: BountyCarrot
+  idPrefix: SG
+
+# Prefix to 'SG'
+- type: !PartialOnly cargoBounty
+  id: BountyDonut
+  idPrefix: SG
+
+# Prefix to 'SG'
+- type: !PartialOnly cargoBounty
+  id: BountyFlower
+  idPrefix: SG
+
+# Prefix to 'SG'
+- type: cargoBounty
+  id: BountyHandcuffs
+  idPrefix: SG
+
+# Prefix to 'SG'
+- type: cargoBounty
+  id: BountyLime
+  idPrefix: SG
+
+# Prefix to 'SG'
+- type: cargoBounty
+  id: BountyMonkeyCube
+  idPrefix: SG
+
+# Prefix to 'SG'
+- type: cargoBounty
+  id: BountyMouse
+  idPrefix: SG
+
+# Prefix to 'SG'
+- type: cargoBounty
+  id: BountyTechDisk
+  idPrefix: SG
+
+# Prefix to 'SG'
+- type: cargoBounty
+  id: BountyToolbox
+  idPrefix: SG
+
+# Disable
+- type: !PartialOnly cargoBounty
+  id: BountyCarp
+  abstract: true
+
+# Disable
+- type: !PartialOnly cargoBounty
+  id: BountyCubanCarp
+  abstract: true
+
+# Disable
+- type: cargoBounty
+  id: BountyAnomalyCore
+  abstract: true
+
+# Disable
+- type: cargoBounty
+  id: BountyRing
+  abstract: true
