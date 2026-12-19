@@ -1,0 +1,25 @@
+# Air mask
+- type: !PartialOnly entityTable
+  id: FillAtmosphericsHardsuit
+  table: !type:AllSelector
+    children: !Clear
+    - id: ClothingOuterHardsuitAtmos
+    - id: OxygenTankFilled
+    - id: TP14ClothingMaskAir
+
+# Air mask
+- type: !PartialOnly entityTable
+  id: FillEngineerHardsuit
+  table: !type:AllSelector
+    children: !Clear
+    - id: ClothingOuterHardsuitEngineering
+    - id: OxygenTankFilled
+    - id: ClothingShoesBootsMag
+    - id: TP14ClothingMaskAir
+
+# Potassium Iodine
+- type: !PartialOnly entityTable
+  id: FillLockerEngineer
+  table: !type:AllSelector
+    children:
+    - id: PillCanisterPotassiumIodide

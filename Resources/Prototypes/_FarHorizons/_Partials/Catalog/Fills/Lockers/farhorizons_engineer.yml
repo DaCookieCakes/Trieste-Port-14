@@ -1,0 +1,5 @@
+- type: !PartialOnly entityTable
+  id: FillLockerAtmospherics
+  table: !type:AllSelector
+    children:
+    - id: PillCanisterPotassiumIodide
