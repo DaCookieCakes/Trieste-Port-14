@@ -1,0 +1,13 @@
+# Air masks
+- type: !PartialOnly entity
+  id: MedkitOxygenFilled
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children: !Clear
+        - id: TP14ClothingMaskAir
+        - id: EmergencyOxygenTankFilled
+        - id: EmergencyMedipen
+        - id: SyringeInaprovaline
+        - id: PillCanisterDexalin
