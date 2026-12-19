@@ -1,0 +1,7 @@
+# Jonk-pockets
+- type: !PartialOnly entityTable
+  id: MaintenanceLockerLoot
+  table: !type:AllSelector
+    children:
+    - id: TP14FoodJonkpocketBanana
+      prob: 0.10
