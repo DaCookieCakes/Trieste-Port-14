@@ -1,0 +1,27 @@
+- type: !PartialOnly markingsGroup
+  id: Moth
+  limits:
+    enum.HumanoidVisualLayers.Tail:
+      limit: 2 # Temporary
+    enum.HumanoidVisualLayers.HeadSide:
+      limit: 1
+      required: true
+      default: [ TP14MarkingMothCollarDefault ]
+    enum.HumanoidVisualLayers.LHand:
+      limit: 3
+      required: false
+    enum.HumanoidVisualLayers.RHand:
+      limit: 3
+      required: false
+    enum.HumanoidVisualLayers.LLeg:
+      limit: 3
+      required: false
+    enum.HumanoidVisualLayers.RLeg:
+      limit: 3
+      required: false
+
+- type: !PartialOnly entity
+  id: MobMoth
+  components:
+  - type: TemperatureDamage
+    heatDamageThreshold: 320
