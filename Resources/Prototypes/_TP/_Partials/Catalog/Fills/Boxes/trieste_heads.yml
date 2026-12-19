@@ -1,0 +1,24 @@
+# Add the fall monitor
+- type: !PartialOnly entity
+  id: BoxCMOCircuitboards
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: TP14FallMonitorCircuitboard
+
+# Remove the salvage boards.
+# NOTE: We have to rebuild the entire list. :p
+- type: !PartialOnly entity
+  id: BoxQMCircuitboards
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children: !Clear
+        - id: CargoBountyComputerCircuitboard
+        - id: CargoRequestComputerCircuitboard
+        - id: CargoSaleComputerCircuitboard
+        - id: CargoShuttleConsoleCircuitboard
+        - id: MailTeleporterMachineCircuitboard

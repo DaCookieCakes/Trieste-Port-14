@@ -36,7 +36,6 @@
         children:
         - id: MedicalTechFabCircuitboard
         - id: CargoRequestMedicalComputerCircuitboard
-        - id: TP14FallMonitorCircuitboard # TRIESTE
 
 - type: entity
   parent: ToteBase
@@ -89,8 +88,8 @@
         - id: CargoRequestComputerCircuitboard
         - id: CargoSaleComputerCircuitboard
         - id: CargoShuttleConsoleCircuitboard
-      # - id: SalvageMagnetMachineCircuitboard    # TRIESTE
-      # - id: SalvageJobBoardComputerCircuitboard # TRIESTE
+        - id: SalvageMagnetMachineCircuitboard
+        - id: SalvageJobBoardComputerCircuitboard
         - id: MailTeleporterMachineCircuitboard
 
 - type: entity

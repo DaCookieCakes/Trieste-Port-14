@@ -19,32 +19,32 @@
   idPrefix: SG
 
 # Prefix to 'SG'
-- type: cargoBounty
+- type: !PartialOnly cargoBounty
   id: BountyHandcuffs
   idPrefix: SG
 
 # Prefix to 'SG'
-- type: cargoBounty
+- type: !PartialOnly cargoBounty
   id: BountyLime
   idPrefix: SG
 
 # Prefix to 'SG'
-- type: cargoBounty
+- type: !PartialOnly cargoBounty
   id: BountyMonkeyCube
   idPrefix: SG
 
 # Prefix to 'SG'
-- type: cargoBounty
+- type: !PartialOnly cargoBounty
   id: BountyMouse
   idPrefix: SG
 
 # Prefix to 'SG'
-- type: cargoBounty
+- type: !PartialOnly cargoBounty
   id: BountyTechDisk
   idPrefix: SG
 
 # Prefix to 'SG'
-- type: cargoBounty
+- type: !PartialOnly cargoBounty
   id: BountyToolbox
   idPrefix: SG
 
@@ -59,11 +59,11 @@
   abstract: true
 
 # Disable
-- type: cargoBounty
+- type: !PartialOnly cargoBounty
   id: BountyAnomalyCore
   abstract: true
 
 # Disable
-- type: cargoBounty
+- type: !PartialOnly cargoBounty
   id: BountyRing
   abstract: true
