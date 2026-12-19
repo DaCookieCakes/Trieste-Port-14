@@ -116,5 +116,4 @@
   gasMolesVisible: 0.6
   color: '#3a758c'
   reagent: Frezon
-  pricePerMole: 5 # TRIESTE: '1' -> '5'
-
+  pricePerMole: 1
