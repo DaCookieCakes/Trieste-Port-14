@@ -337,7 +337,7 @@
     tags:
     - Borg
   - type: AccessReader
-    access: [["Command"], ["Research"], ["TP14SettlerAccessLevel"]]
+    access: [["Command"], ["Research"], ["TP14SettlerAccessLevel"]] # TRIESTE: Settlers.
   - type: ShowJobIcons
   - type: ShowCrewIcons
   - type: InteractionPopup

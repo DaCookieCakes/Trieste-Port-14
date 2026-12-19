@@ -1,0 +1,111 @@
+# Which department tabs each access level appears under in the Trieste ID card console.
+# Access levels listed in none of these show under "Other".
+
+- type: accessDepartment
+  id: DepartmentAA
+  department: DepartmentAA
+  accessLevels:
+  - Quartermaster
+  - Cargo
+  - Salvage
+  - Command
+  - Captain
+  - HeadOfPersonnel
+  - Cryogenics
+  - ChiefEngineer
+  - Engineering
+  - Atmospherics
+  - External
+  - Maintenance
+  - ChiefMedicalOfficer
+  - Medical
+  - Chemistry
+  - Paramedic
+  - ResearchDirector
+  - Research
+  - HeadOfSecurity
+  - Security
+  - Armory
+  - Brig
+  - Detective
+  - GenpopEnter
+  - GenpopLeave
+  - Bar
+  - Kitchen
+  - Hydroponics
+  - Service
+  - Janitor
+  - Theatre
+  - Chapel
+  - Lawyer
+
+- type: accessDepartment
+  id: Cargo
+  department: Cargo
+  accessLevels:
+  - Quartermaster
+  - Cargo
+  - Salvage
+
+- type: accessDepartment
+  id: Command
+  department: Command
+  accessLevels:
+  - Command
+  - Captain
+  - HeadOfPersonnel
+  - ChiefEngineer
+  - ChiefMedicalOfficer
+  - ResearchDirector
+  - HeadOfSecurity
+
+- type: accessDepartment
+  id: Civilian
+  department: Civilian
+  accessLevels:
+  - HeadOfPersonnel
+  - Bar
+  - Kitchen
+  - Hydroponics
+  - Service
+  - Janitor
+  - Theatre
+  - Chapel
+  - Lawyer
+
+- type: accessDepartment
+  id: Medical
+  department: Medical
+  accessLevels:
+  - Cryogenics
+  - ChiefMedicalOfficer
+  - Medical
+  - Chemistry
+  - Paramedic
+
+- type: accessDepartment
+  id: Engineering
+  department: Engineering
+  accessLevels:
+  - ChiefEngineer
+  - Engineering
+  - Atmospherics
+
+- type: accessDepartment
+  id: Science
+  department: Science
+  accessLevels:
+  - ResearchDirector
+  - Research
+
+- type: accessDepartment
+  id: Security
+  department: Security
+  accessLevels:
+  - HeadOfSecurity
+  - Security
+  - Armory
+  - Brig
+  - Detective
+  - GenpopEnter
+  - GenpopLeave

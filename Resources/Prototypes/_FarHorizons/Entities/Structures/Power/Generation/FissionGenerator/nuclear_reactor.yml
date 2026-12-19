@@ -154,7 +154,7 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: AccessReader # You got a permit for that meltdown?
-    access: [["Engineering"], ["TP14SettlerAccessLevel"]] # TP14: Added settler access.
+    access: [["Engineering"], ["TP14SettlerAccessLevel"]] # TRIESTE: Settlers.
   - type: Lock
     unlockOnClick: false
   - type: WarpPoint

@@ -13,7 +13,7 @@
         - id: CerenkiteReactorFuelRod
           amount: 3
   - type: AccessReader
-    access: [ [ "Engineering" ], ["TP14SettlerAccessLevel"] ] # TP14: Added settlers.
+    access: [ [ "Engineering" ], ["TP14SettlerAccessLevel"] ] # TRIESTE: Settlers.
 
 - type: entity
   id: CrateBohrumControlRod

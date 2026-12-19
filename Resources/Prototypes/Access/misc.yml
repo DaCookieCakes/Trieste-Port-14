@@ -1,4 +1,3 @@
-# !! TRIESTE PORT MODIFIED !! #
 - type: accessGroup
   id: AllAccess
   tags:
@@ -35,7 +34,7 @@
   - Atmospherics
   - GenpopEnter
   - GenpopLeave
-  - TP14SettlerAccessLevel # TP14: Added.
+  - TP14SettlerAccessLevel # TRIESTE
 
 - type: accessGroup
   id: General

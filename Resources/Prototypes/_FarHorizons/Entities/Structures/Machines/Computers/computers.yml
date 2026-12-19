@@ -21,7 +21,7 @@
       enum.NuclearReactorUiKey.Key:
         type: NuclearReactorBoundUserInterface
   - type: AccessReader # You got a permit for that meltdown?
-    access: [["Engineering"], ["TP14SettlerAccessLevel"]] # TP14: Added settler access.
+    access: [["Engineering"], ["TP14SettlerAccessLevel"]] # TRIESTE: Settlers.
   - type: Lock
     unlockOnClick: false
   - type: DeviceList
@@ -59,7 +59,7 @@
       enum.TurbineUiKey.Key:
         type: TurbineBoundUserInterface
   - type: AccessReader # Keeps some random tider from blowing up the turbine
-    access: [["Engineering"], ["TP14SettlerAccessLevel"]] # TP14: Added settler access.
+    access: [["Engineering"], ["TP14SettlerAccessLevel"]] # TRIESTE: Settlers.
   - type: Lock
     unlockOnClick: false
   - type: DeviceList
