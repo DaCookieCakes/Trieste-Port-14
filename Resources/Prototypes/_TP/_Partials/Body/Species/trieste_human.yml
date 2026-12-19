@@ -1,3 +1,4 @@
+# More markings for customization.
 - type: !PartialOnly markingsGroup
   id: Human
   limits:
@@ -6,5 +7,13 @@
     enum.HumanoidVisualLayers.HeadSide:
       limit: 2
       required: false
+    enum.HumanoidVisualLayers.LArm:
+      limit: 3
+    enum.HumanoidVisualLayers.RArm:
+      limit: 3
+    enum.HumanoidVisualLayers.LLeg:
+      limit: 3
+    enum.HumanoidVisualLayers.RLeg:
+      limit: 3
     enum.HumanoidVisualLayers.Tail:
       limit: 1

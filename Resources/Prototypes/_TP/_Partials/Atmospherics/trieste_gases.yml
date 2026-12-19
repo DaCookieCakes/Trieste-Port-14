@@ -1,3 +1,4 @@
+# Buff Frezon selling price.
 - type: !PartialOnly gas
   id: Frezon
   pricePerMole: 5

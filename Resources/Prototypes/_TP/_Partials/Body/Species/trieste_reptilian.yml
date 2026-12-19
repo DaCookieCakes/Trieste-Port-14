@@ -1,0 +1,19 @@
+# More markings for customization.
+- type: !PartialOnly markingsGroup
+  id: Reptilian
+  limits:
+    enum.HumanoidVisualLayers.LArm:
+      limit: 3
+    enum.HumanoidVisualLayers.RArm:
+      limit: 3
+    enum.HumanoidVisualLayers.LLeg:
+      limit: 3
+    enum.HumanoidVisualLayers.RLeg:
+      limit: 3
+
+# Undo wiz temperature changes.
+- type: !PartialOnly entity
+  id: MobReptilian
+  components:
+  - type: TemperatureDamage
+    heatDamageThreshold: 400

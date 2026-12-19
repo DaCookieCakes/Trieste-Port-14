@@ -1,3 +1,4 @@
+# More markings for customization.
 - type: !PartialOnly markingsGroup
   id: Moth
   limits:
@@ -7,10 +8,10 @@
       limit: 1
       required: true
       default: [ TP14MarkingMothCollarDefault ]
-    enum.HumanoidVisualLayers.LHand:
+    enum.HumanoidVisualLayers.LArm:
       limit: 3
       required: false
-    enum.HumanoidVisualLayers.RHand:
+    enum.HumanoidVisualLayers.RArm:
       limit: 3
       required: false
     enum.HumanoidVisualLayers.LLeg:
@@ -20,6 +21,7 @@
       limit: 3
       required: false
 
+# Undo wiz temperature changes.
 - type: !PartialOnly entity
   id: MobMoth
   components:
