@@ -1,0 +1,24 @@
+# Disabled
+- type: cargoProduct
+  id: EngineSingularityGenerator
+  abstract: true
+
+# Disabled
+- type: cargoProduct
+  id: EngineSingularityContainment
+  abstract: true
+
+# Disabled
+- type: cargoProduct
+  id: EngineSingularityEmitter
+  abstract: true
+
+# Disabled
+- type: cargoProduct
+  id: EngineTeslaGenerator
+  abstract: true
+
+# Disabled
+- type: cargoProduct
+  id: EngineParticleAccelerator
+  abstract: true
