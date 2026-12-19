@@ -28,10 +28,10 @@
       required: true
       default: [ VulpTailVulp ]
     enum.HumanoidVisualLayers.LArm:
-      limit: 3 # Trieste: '2'
+      limit: 2
       required: false
     enum.HumanoidVisualLayers.RArm:
-      limit: 3 # Trieste: '2'
+      limit: 2
       required: false
     enum.HumanoidVisualLayers.LHand:
       limit: 2
@@ -40,10 +40,10 @@
       limit: 2
       required: false
     enum.HumanoidVisualLayers.LLeg:
-      limit: 3 # Trieste: '2'
+      limit: 2
       required: false
     enum.HumanoidVisualLayers.RLeg:
-      limit: 3 # Trieste: '2'
+      limit: 2
       required: false
     enum.HumanoidVisualLayers.LFoot:
       limit: 2
@@ -146,9 +146,6 @@
   id: MobVulpkanin
   name: Urist McArfArf
   components:
-  - type: TemperatureProtection # TRIESTE
-    heatingCoefficient: 1.2
-    coolingCoefficient: 0.3
   - type: DamageVisuals
     damageOverlayGroups:
       Brute:

@@ -1,0 +1,20 @@
+# More markings for customization.
+- type: !PartialOnly markingsGroup
+  id: Vulpkanin
+  limits:
+    enum.HumanoidVisualLayers.LArm:
+      limit: 3
+    enum.HumanoidVisualLayers.RArm:
+      limit: 3
+    enum.HumanoidVisualLayers.LLeg:
+      limit: 3
+    enum.HumanoidVisualLayers.RLeg:
+      limit: 3
+
+# Undo wiz temperature changes.
+- type: !PartialOnly entity
+  id: MobVulpkanin
+  components:
+  - type: TemperatureProtection
+    coolingCoefficient: 0.3
+    heatingCoefficient: 1.2
