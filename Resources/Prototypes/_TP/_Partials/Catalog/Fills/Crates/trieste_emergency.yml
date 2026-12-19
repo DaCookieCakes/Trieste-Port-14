@@ -1,0 +1,16 @@
+# Replace and add AIR masks.
+- type: !PartialOnly entity
+  id: CrateEmergencyEVA
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children: !Clear
+        - id: TP14ClothingMaskAir
+          amount: 6
+        - id: OxygenTankFilled
+          amount: 6
+        - id: NitrogenTankFilled
+          amount: 6
+        - id: ClothingOuterSuitEmergency
+          amount: 6

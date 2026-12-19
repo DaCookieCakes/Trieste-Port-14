@@ -1,11 +1,11 @@
-# Added water canister.
+# Added a water canister.
 - type: !PartialOnly entityTable
   id: LotteryCanistersEntityTable
   table: !type:GroupSelector
     children:
     - id: TP14WaterCanister
 
-# Added car battery plushie.
+# Added a car battery plushie.
 - type: !PartialOnly entityTable
   id: LotteryPlushiesEntityTable
   table: !type:GroupSelector
