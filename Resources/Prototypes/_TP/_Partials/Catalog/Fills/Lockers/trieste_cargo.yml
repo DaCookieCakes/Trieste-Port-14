@@ -1,0 +1,6 @@
+- type: !PartialOnly entityTable
+  id: LockerFillSalvageSpecialist
+  table: !type:AllSelector
+    children:
+    - id: MiningDrill
+    - id: EmergencyBeacon
