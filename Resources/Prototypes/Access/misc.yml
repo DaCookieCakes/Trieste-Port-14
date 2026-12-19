@@ -34,7 +34,6 @@
   - Atmospherics
   - GenpopEnter
   - GenpopLeave
-  - TP14SettlerAccessLevel # TRIESTE
 
 - type: accessGroup
   id: General
