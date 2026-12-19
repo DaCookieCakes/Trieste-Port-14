@@ -1,0 +1,8 @@
+# Air masks
+- type: !PartialOnly entityTable
+  id: FillLockerWardenHarduit
+  table: !type:AllSelector
+    children: !Clear
+    - id: ClothingOuterHardsuitWarden
+    - id: OxygenTankFilled
+    - id: TP14ClothingMaskAir

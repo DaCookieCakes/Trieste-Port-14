@@ -1,0 +1,16 @@
+- type: !PartialOnly entityTable
+  id: FillLockerDetective
+  table: !type:AllSelector
+    children:
+    - id: LuxuryPen
+    - id: ClothingNeckDetBadge
+    - !type:GroupSelector
+      rolls: !type:RangeNumberSelector
+        range: 0, 2
+      children:
+      - id: BoxFolderBlue
+      - id: BoxFolderRed
+      - id: BoxFolderYellow
+      - id: BoxFolderWhite
+      - id: BoxFolderGrey
+      - id: BoxFolderBlack
