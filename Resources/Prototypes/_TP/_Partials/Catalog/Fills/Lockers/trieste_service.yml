@@ -1,0 +1,34 @@
+# A manual
+- type: !PartialOnly entityTable
+  id: FillLockerBooze
+  table: !type:AllSelector
+    children:
+    - id: BookBartendersManual
+
+# A manual
+# Salt/Pepper Containers
+# Honey bottles
+- type: !PartialOnly entityTable
+  id: FillClosetChef
+  table: !type:AllSelector
+    children: !Clear
+    - id: VariantCubeBox
+    - id: SprayBottleWater
+    - id: FoodBoxCloth
+    - id: ReagentContainerSugar
+    - id: FoodCondimentBottleEnzyme
+    - id: DrinkSoyMilkCarton
+    - !type:AllSelector
+      rolls: 2
+      children:
+      - id: DrinkMilkCarton
+      - id: TP14HoneyBottle
+      - id: ReagentContainerFlour
+      - id: BoxMousetrap
+    - id: ReagentContainerSalt
+    - id: ReagentContainerPepper
+    - id: BookHowToCookForFortySpaceman
+    - id: PlushieLizardJobChef
+      prob: 0.02
+    - id: PlushieLizardJobServiceworker
+      prob: 0.02
