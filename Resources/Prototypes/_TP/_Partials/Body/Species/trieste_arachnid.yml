@@ -1,0 +1,14 @@
+- type: !PartialOnly markingsGroup
+  id: Arachnid
+  limits:
+    enum.HumanoidVisualLayers.HeadTop:
+      limit: 1
+      required: false
+    enum.HumanoidVisualLayers.LArm:
+      limit: 3
+    enum.HumanoidVisualLayers.RArm:
+      limit: 3
+    enum.HumanoidVisualLayers.LLeg:
+      limit: 3
+    enum.HumanoidVisualLayers.RLeg:
+      limit: 3

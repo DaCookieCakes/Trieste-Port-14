@@ -1,0 +1,9 @@
+- type: !PartialOnly markingsGroup
+  id: Arachnid
+  limits:
+    enum.HumanoidVisualLayers.Eyes:
+      limit: 1
+      default: [ ArachnidEyesDefault ]
+      required: true
+    enum.HumanoidVisualLayers.Chest:
+      limit: 4
