@@ -1,0 +1,20 @@
+# Added water canister.
+- type: !PartialOnly entityTable
+  id: LotteryCanistersEntityTable
+  table: !type:GroupSelector
+    children:
+    - id: TP14WaterCanister
+
+# Added car battery plushie.
+- type: !PartialOnly entityTable
+  id: LotteryPlushiesEntityTable
+  table: !type:GroupSelector
+    children:
+    - id: TP14carbatteryplushie
+
+# Added Jonk-pockets
+- type: !PartialOnly entityTable
+  id: LotteryNotUsefulEntityTable
+  table: !type:GroupSelector
+    children:
+    - id: TP14FoodBoxJonkpocketJonk
