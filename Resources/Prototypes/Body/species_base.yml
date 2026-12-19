@@ -157,11 +157,6 @@
     - FootstepSound
     - DoorBumpOpener
     - AnomalyHost
-  - type: JumpAbility # TRIESTE
-  - type: AutoEmote # TRIESTE
-    emotes:
-    - NaturalSneeze
-    - NaturalCough
 
 - type: entity
   abstract: true
@@ -200,10 +195,9 @@
   - type: Fingerprint
   - type: Blindable
   - type: Temperature
-    specificHeat: 42 # TRIESTE
   - type: TemperatureDamage
-    heatDamageThreshold: 325 # TRIESTE: '316.15'
-    coldDamageThreshold: 260 # TRIESTE: '273.15'
+    heatDamageThreshold: 316.15
+    coldDamageThreshold: 273.15
     coldDamage:
       types:
         Cold: 0.1 #per second, scales with temperature & other constants
@@ -212,9 +206,9 @@
         Heat: 1.5 #per second, scales with temperature & other constants
   - type: TemperatureSpeed
     thresholds:
-      293: 1 # Trieste: '0.9'
-      280: 1 # Trieste: '0.8'
-      260: 1 # Trieste: '0.7'
+      293: 0.9
+      280: 0.8
+      260: 0.7
   - type: ThermalRegulator
     metabolismHeat: 800
     radiatedHeat: 100

@@ -1,0 +1,18 @@
+- type: !PartialOnly entity
+  id: BaseSpeciesMobNoCrawl
+  components:
+  - type: JumpAbility       # TRIESTE: Jumping.
+  - type: AutoEmote         # TRIESTE: Auto-emotes.
+    emotes:
+    - NaturalSneeze
+    - NaturalCough
+  - type: Temperature       # TRIESTE: Undo temperature changes.
+    specificHeat: 42
+  - type: TemperatureDamage # TRIESTE: Undo temperature changes.
+    heatDamageThreshold: 325
+    coldDamageThreshold: 260
+  - type: TemperatureSpeed  # TRIESTE: Undo temperature changes.
+    thresholds:
+      293: 1
+      280: 1
+      260: 1
