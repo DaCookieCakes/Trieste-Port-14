@@ -1,0 +1,9 @@
+# Scurrets need warmth too!
+- type: !PartialOnly entity
+  id: CrateFunScurret
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - id: ClothingOuterCoatBomber
