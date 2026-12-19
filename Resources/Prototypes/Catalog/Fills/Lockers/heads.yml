@@ -285,7 +285,7 @@
   id: FillResearchDirectorHardsuit
   table: !type:AllSelector
     children:
-    - id: TP14ClothingMaskAir # TRIESTE: 'ClothingMaskBreath'
+    - id: ClothingMaskBreath
     - id: ClothingOuterHardsuitRd
     - id: OxygenTankFilled
 
@@ -327,6 +327,7 @@
       prob: 0.50
     - id: ClothingBeltSecurityFilled
     - id: ClothingEyesGlassesSecurity
+    - id: ClothingHandsGlovesCombat
     - id: ClothingHeadsetAltSecurity
     - id: ClothingNeckSecuritymedal
     - id: ClothingOuterCoatHoSTrench

@@ -1,0 +1,8 @@
+# Air masks
+- type: !PartialOnly entityTable
+  id: FillResearchDirectorHardsuit
+  table: !type:AllSelector
+    children: !Clear
+    - id: TP14ClothingMaskAir
+    - id: ClothingOuterHardsuitRd
+    - id: OxygenTankFilled
