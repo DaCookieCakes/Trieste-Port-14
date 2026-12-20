@@ -1,0 +1,9 @@
+# Just in-case sec is a dumb dumb
+- type: entityTable
+  id: FillWardrobePrison
+  table: !type:AllSelector
+    children:
+    - !type:AllSelector
+      rolls: 2
+      children:
+      - id: ClothingHeadsetGrey
