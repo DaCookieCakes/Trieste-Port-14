@@ -46167,7 +46167,7 @@ entities:
     - type: Transform
       parent: 2
       pos: 11.5,35.5
-- proto: LockerCaptainFilledTrident
+- proto: TP14LockerOverseerFilled
   entities:
   - uid: 371
     components:

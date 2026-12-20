@@ -24,11 +24,11 @@
       - !type:PlayerCountCondition
         max: 15
 
-
 - type: entity
-  id: LockerCaptainFilledTrident
-  suffix: Trieste, Filled, Trident
-  parent: LockerCaptain
+  parent: TP14LockerOverseer
+  id: TP14LockerOverseerFilled
+  suffix: Trieste, Overseer, Filled
+  name: overseer's locker
   components:
   - type: EntityTableContainerFill
     containers:

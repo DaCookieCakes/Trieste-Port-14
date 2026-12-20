@@ -51,3 +51,13 @@
     stateBaseClosed: h2o
     stateDoorOpen: h2o_open
     stateDoorClosed: h2o_door
+
+# Overseer
+- type: entity
+  parent: LockerCaptain
+  id: TP14LockerOverseer
+  name: overseer's locker
+  suffix: Trieste, Overseer
+  components:
+  - type: Sprite
+    sprite: _TP/Structures/Storage/closet.rsi

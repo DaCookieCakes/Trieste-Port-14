@@ -1,12 +1,21 @@
 {
     "version": 1,
     "license": "CC-BY-SA-3.0",
-    "copyright": "Med and welded taken from tgstation and edited by Cookie (FatherCheese), H2O lockers by Cookie (FatherCheese) for Trieste Port 14",
+    "copyright": "Med, welded, and cap taken from tgstation and edited by Cookie for Trieste Port. H2O lockers by Cookie for Trieste Port.",
     "size": {
         "x": 32,
         "y": 32
     },
     "states": [
+        {
+            "name": "cap"
+        },
+        {
+            "name": "cap_door"
+        },
+        {
+            "name": "cap_open"
+        },
         {
             "name": "generic"
         },
@@ -32,7 +41,7 @@
             "name": "med"
         },
         {
-            "name":"med_door"
+            "name": "med_door"
         },
         {
             "name": "med_open"
