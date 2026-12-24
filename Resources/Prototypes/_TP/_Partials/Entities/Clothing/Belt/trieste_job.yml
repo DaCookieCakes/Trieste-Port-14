@@ -1,0 +1,8 @@
+# Honey
+- type: !PartialOnly entity
+  id: ClothingBeltChef
+  components:
+  - type: Storage
+    whitelist:
+      tags:
+      - TP14TagHoney

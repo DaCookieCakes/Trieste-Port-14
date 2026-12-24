@@ -96,7 +96,7 @@
     - WhitelistChameleon
 
 - type: entity
-  parent: BaseClothingBeltEngineering
+  parent: [BaseClothingBeltEngineering, BaseCommandContraband]
   id: ClothingBeltChiefEngineer
   name: chief engineer's toolbelt
   description: Holds tools, looks snazzy.
@@ -141,11 +141,7 @@
       - WireBrush
       - LightReplacer
       - CleanerGrenade
-      - Screwdriver
-      - Crowbar
-      - Powerdrill
       components:
-      - TRayScanner
       - SprayPainter
       - SprayPainterAmmo
   - type: ItemMapper
@@ -253,6 +249,14 @@
         whitelist:
           tags:
           - Spray
+      # spray_med:
+      #   whitelist:
+      #     tags:
+      #     - SprayMedical
+      # wrench_medical:
+      #   whitelist:
+      #     tags:
+      #     - WrenchMedical
       wrench:
         whitelist:
           tags:
@@ -370,7 +374,6 @@
       - Skewer
       - MonkeyCube
       - Mayo
-      - TP14TagHoney # TRIESTE
       components:
       - Mousetrap
       - Smokable

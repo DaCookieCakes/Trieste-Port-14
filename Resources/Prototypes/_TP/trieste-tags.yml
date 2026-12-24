@@ -36,6 +36,7 @@
 - type: Tag
   id: Harpoon
 
+# Prototypes/_TP/_Partials/Entities/Clothing/Belt/trieste_job.yml
 # Prototypes/_TP/Entities/Objects/Consumable/Food/ingredients.yml
 - type: Tag
   id: TP14TagHoney
