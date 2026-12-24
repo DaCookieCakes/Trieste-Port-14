@@ -20,8 +20,6 @@
       FoodCondimentBottleVinegar: 2
       ReagentContainerOliveoil: 2
       ReagentContainerMayo: 1
-      TP14HoneyBottle: 1 # TRIETSE
-      JugCornoil: 1 # STARLIGHT
   - name: vending-machine-category-fresh-ingredients
     icon: { entity: FoodContainerEgg }
     startingInventory:

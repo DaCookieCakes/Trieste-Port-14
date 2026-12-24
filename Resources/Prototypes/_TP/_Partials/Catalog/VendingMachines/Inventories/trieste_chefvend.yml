@@ -1,0 +1,7 @@
+# Honey
+- type: !PartialOnly vendingMachineInventory
+  id: ChefvendInventory
+  categories:
+  - !CombineIndex:1
+    startingInventory:
+      TP14HoneyBottle: 1
