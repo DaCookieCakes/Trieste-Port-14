@@ -115,10 +115,10 @@
     sprite: Clothing/Back/Backpacks/medical.rsi
 
 - type: entity
-  parent: [ BaseNanotrasenContraband, ClothingBackpack ] #TP14
+  parent: [ClothingBackpack, BaseCommandContraband]
   id: ClothingBackpackCaptain
-  name: captains's backpack
-  description: It's a special blue backpack, reminicent of those worn by Nanotrasen command.
+  name: captain's backpack
+  description: It's a special backpack made exclusively for Nanotrasen officers.
   components:
   - type: Sprite
     sprite: Clothing/Back/Backpacks/captain.rsi
@@ -165,8 +165,8 @@
 - type: entity
   parent: ClothingBackpack
   id: ClothingBackpackVirology
-  name: medical backpack
-  description: A backpack made of hypo-allergenic fibers. It's designed to help prevent the spread of disease.
+  name: virology backpack
+  description: A backpack made of hypo-allergenic fibers. It's designed to help prevent the spread of disease. Smells like monkey.
   components:
   - type: Sprite
     sprite: Clothing/Back/Backpacks/virology.rsi
@@ -207,7 +207,17 @@
     - type: Sprite
       sprite: Clothing/Back/Backpacks/merc.rsi
 
-#ERT
+# CentComm
+- type: entity
+  parent: [ClothingBackpack, BaseCentcommContraband]
+  id: ClothingBackpackCentComm
+  name: CentComm backpack
+  description: A top-of-the-line backpack reserved for Central Command staff. It's not any bigger than a normal backpack, but it sits VERY comfortably on the shoulders.
+  components:
+  - type: Sprite
+    sprite: Clothing/Back/Backpacks/centcomm.rsi
+
+# Task Force
 - type: entity
   parent: [ ClothingBackpack, BaseTaskForceContraband ]
   id: ClothingBackpackERTLeader

@@ -1,0 +1,11 @@
+# NT Contraband
+- type: !PartialOnly entity
+  parent: [ !Index:1 BaseNanotrasenContraband ]
+  id: ClothingBackpackCaptain
+
+# Medical recolor
+# TODO TRIESTE: Medical mint-green (as its own ent!)
+- type: !PartialOnly entity
+  id: ClothingBackpackVirology
+  name: medical backpack
+  description: It's a backpack with lining for a sterile environment. It's colored in medical mint-green.
