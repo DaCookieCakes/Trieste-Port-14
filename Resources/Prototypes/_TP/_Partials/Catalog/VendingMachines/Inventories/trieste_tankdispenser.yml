@@ -1,0 +1,15 @@
+# Water Tanks
+- type: !PartialOnly vendingMachineInventory
+  id: TankDispenserEVAInventory
+  categories:
+  - !CombineIndex:0
+    startingInventory:
+      TP14WaterTankFilled: 10
+
+# Water Tanks
+- type: !PartialOnly vendingMachineInventory
+  id: TankDispenserEngineeringInventory
+  categories:
+  - !CombineIndex:0
+    startingInventory:
+      TP14WaterTankFilled: 10

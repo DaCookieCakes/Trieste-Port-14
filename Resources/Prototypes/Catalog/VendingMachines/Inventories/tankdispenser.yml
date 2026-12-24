@@ -6,7 +6,6 @@
     startingInventory:
       OxygenTankFilled: 10
       NitrogenTankFilled: 10
-      TP14WaterTankFilled: 10 # TRIESTE
 
 - type: vendingMachineInventory
   id: TankDispenserEngineeringInventory
@@ -17,4 +16,3 @@
       PlasmaTankFilled: 10
       NitrogenTankFilled: 10
       OxygenTankFilled: 10
-      TP14WaterTankFilled: 10 # TRIESTE
