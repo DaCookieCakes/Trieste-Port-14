@@ -25,18 +25,18 @@
   description: "24karat gold infused with plasteel and branded with the Nanotrasen logo. Used by Quartermasters and NT agents alike"
   components:
   - type: Sprite
-    sprite: _TP/Clothing/Hands/Gloves/KnuckleDusters/NTknuckleduster.rsi
+    sprite: Clothing/Hands/Gloves/KnuckleDusters/goldenknuckleduster.rsi
     state: goldenknuckleduster
   - type: Clothing
-    sprite: _TP/Clothing/Hands/Gloves/KnuckleDusters/NTknuckleduster.rsi
+    sprite: Clothing/Hands/Gloves/KnuckleDusters/goldenknuckleduster.rsi
   - type: Fiber
     fiberColor: fibers-gold
   - type: MeleeWeapon
     attackRate: 1.5
     damage:
       types:
-        Blunt: 8
-        Piercing: 8
+        Blunt: 7
+        Piercing: 7
     soundHit:
       collection: Punch
     animation: WeaponArcFist
@@ -44,6 +44,7 @@
   - type: Tag
     tags:
     - WhitelistChameleon
+    - Kangaroo
 
 - type: entity
   parent: ClothingHandsBase
