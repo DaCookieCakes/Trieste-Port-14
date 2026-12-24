@@ -1,0 +1,52 @@
+# Rename passenger
+- type: !PartialOnly entity
+  id: ClothingHeadsetGrey
+  name: citizen headset
+
+# Rename mining
+- type: !PartialOnly entity
+  id: ClothingHeadsetMining
+  name: expeditions headset
+  description: A headset used by the expeditions team.
+
+# Rename QM
+- type: !PartialOnly entity
+  id: ClothingHeadsetQM
+  name: hm headset
+  description: A headset used by the harbormaster.
+
+# New description
+# Removed all keys, as they don't control Trieste.
+- type: !PartialOnly entity
+  id: ClothingHeadsetCentCom
+  description: A headset used by the evil upper echelons of NanoTrasen.
+  components:
+  - type: ContainerFill
+    containers: !Clear
+      key_slots:
+      - EncryptionKeyCentCom 
+
+# New description
+- type: !PartialOnly entity
+  id: ClothingHeadsetEngineering
+  description: A headset for engineers to chat while their home sinks around them.
+
+# New description
+- type: !PartialOnly entity
+  id: ClothingHeadsetFreelance
+  description: This is used by a roaming group of freelancers and settlers.
+
+# New description
+- type: !PartialOnly entity
+  id: ClothingHeadsetMedical
+  description: A headset for the trained staff of Trieste's hospital.
+
+# New description
+- type: !PartialOnly entity
+  id: ClothingHeadsetService
+  description: A headset used by service staff. Tasked to keep the people full and happy, and the platform clean of seagull poo.
+
+# New description
+- type: !PartialOnly entity
+  id: ClothingHeadsetWizard
+  description: A headset used by the whimsical space wizards.
