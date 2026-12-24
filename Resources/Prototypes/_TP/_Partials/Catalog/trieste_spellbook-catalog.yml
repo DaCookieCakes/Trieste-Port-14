@@ -1,0 +1,25 @@
+# Disable this shit
+- type: !PartialOnly listing
+  id: SpellbookRodForm
+  abstract: true
+
+# Disable this shit
+- type: !PartialOnly listing
+  id: SpellbookSmite
+  abstract: true
+
+# Disable this shit
+# TODO TREISTE: Look into making it revert
+- type: !PartialOnly listing
+  id: SpellbookCluwne
+  abstract: true
+
+# Disable this shit
+- type: !PartialOnly listing
+  id: SpellbookEventSummonGuns
+  abstract: true
+
+# Disable this shit
+- type: !PartialOnly listing
+  id: SpellbookEventSummonMagic
+  abstract: true
