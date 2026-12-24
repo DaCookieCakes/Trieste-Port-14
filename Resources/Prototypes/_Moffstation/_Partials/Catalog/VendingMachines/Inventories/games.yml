@@ -1,0 +1,9 @@
+# Card games
+- type: !PartialOnly vendingMachineInventory
+  id: GoodCleanFunInventory
+  categories:
+  - !CombineIndex:2
+    startingInventory:
+      PlayingCardDeckBoxBlack: 2
+      NunoCardDeckBox: 1
+      GoFishCardDeckBox: 1
