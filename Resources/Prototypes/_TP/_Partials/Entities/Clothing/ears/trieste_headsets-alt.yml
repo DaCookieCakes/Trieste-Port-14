@@ -1,0 +1,22 @@
+# Rename QM
+# It's command contraband
+- type: !PartialOnly entity
+  parent: [ BaseCommandContraband ]
+  id: ClothingHeadsetAltCargo
+  name: harbormaster's over-ear headset
+
+# Removed all keys, as they don't control Trieste.
+# It's CC contraband
+- type: !PartialOnly entity
+  parent: [ BaseCentcommContraband ]
+  id: ClothingHeadsetAltCentCom
+  components:
+  - type: ContainerFill
+    containers: !Clear
+      key_slots:
+      - EncryptionKeyCentCom
+
+# Renamed HoS
+- type: !PartialOnly entity
+  id: ClothingHeadsetAltSecurity
+  name: marshal's over-ear headset
