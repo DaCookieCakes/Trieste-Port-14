@@ -1,0 +1,7 @@
+# Lunchboxes
+- type: !PartialOnly vendingMachineInventory
+  id: DinnerwareInventory
+  categories:
+  - !CombineIndex:2
+    startingInventory:
+      TP14LunchboxBase: 5
