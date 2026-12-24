@@ -1,0 +1,17 @@
+# Lower picks
+# Add drills
+# Add harpoons
+# Remove Accelerators
+- type: !PartialOnly vendingMachineInventory
+  id: SalvageEquipmentInventory
+  categories:
+  - !CombineIndex:0
+    startingInventory:
+      Pickaxe: 3
+      MiningDrill: 3
+      TP14HarpoonGun: 4
+      TP14Harpoon: 8
+      WeaponProtoKineticAccelerator: !Remove
+    contrabandInventory:
+      TP14HarpoonBomb: 2
+      TP14PiezoHarpoon: 2

@@ -5,18 +5,13 @@
     icon: { entity: Pickaxe }
     startingInventory:
       Crowbar: 2
-      Pickaxe: 3
-      MiningDrill: 3 # TRIESTE
+      Pickaxe: 4
       OreBag: 4
       Flare: 4
       FlashlightLantern: 2
       HandheldGPSBasic: 2
       RadioHandheld: 2
       WeaponGrapplingGun: 4
-      TP14HarpoonGun: 4 # TRIESTE
-      TP14Harpoon: 8 # TRIESTE
-     # WeaponProtoKineticAccelerator: 4 # TRIESTE
+      WeaponProtoKineticAccelerator: 4
     contrabandInventory:
       PlushieCarp: 1
-    TP14HarpoonBomb: 2 # TRIESTE
-    TP14PiezoHarpoon: 2 # TRIESTE
