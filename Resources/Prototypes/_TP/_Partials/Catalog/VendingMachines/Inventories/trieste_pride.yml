@@ -1,0 +1,8 @@
+# Maid uniforms, for the funny.
+- type: !PartialOnly vendingMachineInventory
+  id: PrideDrobeInventory
+  categories:
+  - !CombineIndex:3
+    contrabandInventory:
+      ClothingUniformJumpskirtJanimaid: 1
+      ClothingUniformJumpskirtJanimaidmini: 1
