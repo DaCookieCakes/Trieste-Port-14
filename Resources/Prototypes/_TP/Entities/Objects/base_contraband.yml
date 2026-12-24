@@ -4,6 +4,8 @@
   components:
   - type: Contraband
     severity: Nanotrasen
+    allowedDepartments: [  ]
+    allowedJobs: [  ]
 
 - type: entity
   id: BaseSolGovContraband
@@ -11,3 +13,4 @@
   components:
   - type: Contraband
     severity: SolGov
+    allowedDepartments: [ CentralCommand ]
