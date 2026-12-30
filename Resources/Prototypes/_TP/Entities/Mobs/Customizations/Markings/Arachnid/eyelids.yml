@@ -1,0 +1,13 @@
+- type: markingEyelids
+  id: ArachnidEyelidsJumper
+  sprite: /Textures/_TP/Mobs/Customization/Arachnid/eyelids_jumper.rsi
+  markings:
+  - ArachnidEyesJumper
+  - ArachnidEyesJumperGlowing
+
+- type: markingEyelids
+  id: ArachnidEyelidsRound
+  sprite: /Textures/_TP/Mobs/Customization/Arachnid/eyelids_round.rsi
+  markings:
+  - ArachnidEyesRound
+  - ArachnidEyesRoundGlowing
