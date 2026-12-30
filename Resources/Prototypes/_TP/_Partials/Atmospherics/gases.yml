@@ -1,0 +1,4 @@
+# Buff frezon
+- type: !PartialOnly gas
+  id: Frezon
+  pricePerMole: 5
