@@ -1,0 +1,47 @@
+# New text
+- type: !PartialOnly alertLevel
+  id: Green
+  announcement: tp-alert-level-green-announcement
+  instructions: tp-alert-level-green-instructions
+
+# New text
+- type: !PartialOnly alertLevel
+  id: Blue
+  announcement: tp-alert-level-blue-announcement
+  instructions: tp-alert-level-blue-instructions
+
+# New text
+- type: !PartialOnly alertLevel
+  id: Red
+  announcement: tp-alert-level-red-announcement
+  instructions: tp-alert-level-red-instructions
+
+# New text
+- type: !PartialOnly alertLevel
+  id: Violet
+  announcement: tp-alert-level-violet-announcement
+  instructions: tp-alert-level-violet-instructions
+
+# New text
+- type: !PartialOnly alertLevel
+  id: Yellow 
+  announcement: tp-alert-level-yellow-announcement
+  instructions: tp-alert-level-yellow-instructions
+
+# New text
+- type: !PartialOnly alertLevel
+  id: Gamma
+  announcement: tp-alert-level-gamma-announcement
+  instructions: tp-alert-level-gamma-instructions
+
+# New text
+- type: !PartialOnly alertLevel
+  id: DeltaNuke
+  announcement: tp-alert-level-delta-announcement
+  instructions: tp-alert-level-delta-instructions
+
+# New text
+- type: !PartialOnly alertLevel
+  id: Epsilon
+  announcement: tp-alert-level-epsilon-announcement
+  instructions: tp-alert-level-epsilon-instructions 
