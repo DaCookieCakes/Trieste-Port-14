@@ -1,0 +1,5 @@
+# Remove ambience
+- type: !PartialOnly soundCollection
+  id: AmbienceSpace
+  files:
+  - !Remove /Audio/Lobby/title2.ogg
