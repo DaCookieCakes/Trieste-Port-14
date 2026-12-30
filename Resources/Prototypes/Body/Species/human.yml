@@ -3,10 +3,7 @@
   id: Human
   limits:
     enum.HumanoidVisualLayers.HeadTop:
-      limit: 2 # TRIESTE: '1'
-      required: false
-    enum.HumanoidVisualLayers.HeadSide: # TRIESTE: Added.
-      limit: 2
+      limit: 1
       required: false
     enum.HumanoidVisualLayers.Hair:
       limit: 1
@@ -46,7 +43,7 @@
       limit: 1
       required: false
     enum.HumanoidVisualLayers.Tail:
-      limit: 1 # Triest: '0'
+      limit: 0
       required: false
     enum.HumanoidVisualLayers.Special:
       limit: 0
