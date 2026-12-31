@@ -1,0 +1,21 @@
+# Add limb markings
+- type: !PartialOnly markingsGroup
+  id: Slime
+  limits:
+    enum.HumanoidVisualLayers.LArm:
+      limit: 3
+    enum.HumanoidVisualLayers.RArm:
+      limit: 3
+    enum.HumanoidVisualLayers.LLeg:
+      limit: 3
+    enum.HumanoidVisualLayers.RLeg:
+      limit: 3
+
+# SeaWater is water too!
+- type: !PartialOnly entity
+  id: MobSlimePerson
+  components:
+  - type: Reactive
+    reactions:
+    - !CombineIndex:1
+      reagents: [ SeaWater ]

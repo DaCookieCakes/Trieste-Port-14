@@ -13,10 +13,10 @@
       limit: 2
       required: false
     enum.HumanoidVisualLayers.LArm:
-      limit: 3 # Trieste: '1'
+      limit: 1
       required: false
     enum.HumanoidVisualLayers.RArm:
-      limit: 3 # Trieste: '1'
+      limit: 1
       required: false
     enum.HumanoidVisualLayers.LHand:
       limit: 1
@@ -25,10 +25,10 @@
       limit: 1
       required: false
     enum.HumanoidVisualLayers.LLeg:
-      limit: 3 # Trieste: '1'
+      limit: 1
       required: false
     enum.HumanoidVisualLayers.RLeg:
-      limit: 3 # Trieste: '1'
+      limit: 1
       required: false
     enum.HumanoidVisualLayers.LFoot:
       limit: 1
@@ -261,7 +261,7 @@
   - type: Metabolizer
     maxReagents: 6
     metabolizerTypes: [ Slime ]
-    stages: [ Digestion, Bloodstream, Metabolites ]
+    stages: [ Metabolites, Bloodstream, Digestion ]
 
 - type: entity
   parent: [ OrganBaseEyes, OrganSlimePersonInternal, OrganSlimePersonExternal ]
