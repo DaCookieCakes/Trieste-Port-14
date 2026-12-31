@@ -1,0 +1,21 @@
+# Allow more hair/facial hair
+# Added head markings
+# Allow more limb markings
+- type: !PartialOnly markingsGroup
+  id: Vox
+  limits:
+    enum.HumanoidVisualLayers.Hair:
+      onlyGroupWhitelisted: false
+    enum.HumanoidVisualLayers.FacialHair:
+      onlyGroupWhitelisted: false
+    enum.HumanoidVisualLayers.HeadSide:
+      limit: 2
+      required: false
+    enum.HumanoidVisualLayers.LArm:
+      limit: 3
+    enum.HumanoidVisualLayers.RArm:
+      limit: 3
+    enum.HumanoidVisualLayers.LLeg:
+      limit: 3
+    enum.HumanoidVisualLayers.RLeg:
+      limit: 3
