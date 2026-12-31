@@ -1,0 +1,25 @@
+# Jumping
+# Auto-emotes
+- type: !PartialOnly entity
+  id: BaseSpeciesMobNoCrawl
+  components:
+  - type: JumpAbility
+  - type: AutoEmote
+    emotes:
+    - NaturalSneeze
+    - NaturalCough
+
+# Revert temperature changes
+- type: !PartialOnly entity
+  id: BaseSpeciesMobOrganicNoCrawl
+  components:
+  - type: Temperature
+    specificHeat: 42
+  - type: TemperatureDamage
+    heatDamageThreshold: 325
+    coldDamageThreshold: 260
+  - type: TemperatureSpeed
+    thresholds:
+      293: 1
+      280: 1
+      260: 1

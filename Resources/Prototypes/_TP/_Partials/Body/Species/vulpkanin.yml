@@ -14,6 +14,7 @@
 # Revert temperature changes
 - type: !PartialOnly entity
   id: MobVulpkanin
+  components:
   - type: TemperatureProtection
     heatingCoefficient: 1.2
     coolingCoefficient: 0.3
