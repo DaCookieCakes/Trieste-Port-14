@@ -10,7 +10,7 @@
       limit: 0
       required: false
     enum.HumanoidVisualLayers.Tail:
-      limit: 2 # TRIESTE: '1' - Temporary fix.
+      limit: 1
       required: true
       default: [ MothWingsDefault ]
     enum.HumanoidVisualLayers.Chest:
@@ -20,10 +20,6 @@
       limit: 1
       required: true
       default: [ MothAntennasDefault ]
-    enum.HumanoidVisualLayers.HeadSide: # Trieste: Added.
-      limit: 1
-      required: true
-      default: [ TP14MarkingMothCollarDefault ]
     enum.HumanoidVisualLayers.Snout:
       limit: 1
       required: false
@@ -34,16 +30,16 @@
       limit: 1
       required: false
     enum.HumanoidVisualLayers.LHand:
-      limit: 2 # TRIESTE: '1'
+      limit: 1
       required: false
     enum.HumanoidVisualLayers.RHand:
-      limit: 2 # TRIESTE: '1'
+      limit: 1
       required: false
     enum.HumanoidVisualLayers.LLeg:
-      limit: 2 # TRIESTE: '1'
+      limit: 1
       required: false
     enum.HumanoidVisualLayers.RLeg:
-      limit: 2 # TRIESTE: '1'
+      limit: 1
       required: false
     enum.HumanoidVisualLayers.LFoot:
       limit: 1
@@ -183,7 +179,7 @@
       types:
         Heat: 2.5 # moths burn more easily
   - type: TemperatureDamage # Moths hate the heat and thrive in the cold.
-    heatDamageThreshold: 320 # TRIESTE: '314.15'
+    heatDamageThreshold: 314.15
     coldDamageThreshold: 230
     coldDamage:
       types:

@@ -1,0 +1,27 @@
+# 'Temporary' tail fix
+# Collar markings - TODO TRIESTE: Replace with Starlight PR.
+# Add limb markings
+- type: !PartialOnly markingsGroup
+  id: Moth
+  limits:
+    enum.HumanoidVisualLayers.Tail:
+      limit: 2
+    enum.HumanoidVisualLayers.HeadSide:
+      limit: 1
+      required: true
+      default: [ TP14MarkingMothCollarDefault ]
+    enum.HumanoidVisualLayers.LArm:
+      limit: 3
+    enum.HumanoidVisualLayers.RArm:
+      limit: 3
+    enum.HumanoidVisualLayers.LLeg:
+      limit: 3
+    enum.HumanoidVisualLayers.RLeg:
+      limit: 3
+
+# Undo heat changes
+- type: !PartialOnly entity
+  id: MobMoth
+  components:
+  - type: TemperatureDamage
+    heatDamageThreshold: 320
