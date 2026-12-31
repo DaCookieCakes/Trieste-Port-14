@@ -1,0 +1,19 @@
+# Allow more limb markings
+- type: !PartialOnly markingsGroup
+  id: Vulpkanin
+  limits:
+    enum.HumanoidVisualLayers.LArm:
+      limit: 3
+    enum.HumanoidVisualLayers.RArm:
+      limit: 3
+    enum.HumanoidVisualLayers.LLeg:
+      limit: 3
+    enum.HumanoidVisualLayers.RLeg:
+      limit: 3
+
+# Revert temperature changes
+- type: !PartialOnly entity
+  id: MobVulpkanin
+  - type: TemperatureProtection
+    heatingCoefficient: 1.2
+    coolingCoefficient: 0.3
