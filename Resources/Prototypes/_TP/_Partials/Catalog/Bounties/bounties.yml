@@ -1,0 +1,275 @@
+### A ###
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyArtifact
+  description: tp-bounty-description-artifact
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyArtifactFragment
+  description: tp-bounty-description-artifact-fragment
+
+# Disabled
+- type: !PartialOnly cargoBounty
+  id: BountyAnomalyCore
+  abstract: true
+
+
+### B ###
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyBaseballBat
+  description: tp-bounty-description-baseball-bat
+  idPrefix: ILL
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyBattery
+  description: tp-bounty-description-battery
+  idPrefix: UAS
+
+# New description
+# New prefix
+# New reward - hehe
+- type: !PartialOnly cargoBounty
+  id: BountyBanana
+  description: tp-bounty-description-banana
+  idPrefix: honkmother
+  reward: 6007
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyBeer
+  description: tp-bounty-description-beer
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyBread
+  description: tp-bounty-description-bread
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyBorgModule
+  description: tp-bounty-description-borg-module
+  idPrefix: SV
+
+
+### C ###
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyCarrot
+  description: tp-bounty-description-carrot
+  idPrefix: SG
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyCarp
+  description: tp-bounty-description-carp
+  idPrefix: TP
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyChili
+  description: tp-bounty-description-chili
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyCorn
+  description: tp-bounty-description-corn
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyCottonBoll
+  description: tp-bounty-description-cotton-boll
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyCrayon
+  description: tp-bounty-description-crayon
+
+
+### D ###
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyDonut
+  description: tp-bounty-description-donut
+  idPrefix: Alai-III
+
+
+### F ###
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyFlower
+  description: tp-bounty-description-flower
+  idPrefix: A.G.E.
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyFood
+  description: tp-bounty-description-food
+
+
+### H ###
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyHandcuffs
+  description: tp-bounty-description-handcuffs
+  idPrefix: IBR
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyHiVizVest
+  description: tp-bounty-description-hi-viz-vest
+  idPrefix: TL-O32C
+
+
+### K ###
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyKnife
+  description: tp-bounty-description-knife
+
+
+### L ###
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyLaserGun
+  description: tp-bounty-description-lasergun
+  idPrefix: ANT-PR
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyLemon
+  description: tp-bounty-description-lemon
+
+
+### M ###
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyMedkitBox
+  description: tp-bounty-description-medkit-box
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyMonkeyCube
+  description: tp-bounty-description-monkey-cube
+  idPrefix: SG
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyMouse
+  description: tp-bounty-description-mouse
+  idPrefix: TP
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyMicrowaveMachineBoard
+  description: tp-bounty-description-microwave-machine-board
+
+
+### P ###
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyPancake
+  description: tp-bounty-description-pancake
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyPen
+  description: tp-bounty-description-pen
+  idPrefix: IX-812
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyPie
+  description: tp-bounty-description-pie
+
+
+### R ###
+
+# Disabled
+- type: !PartialOnly cargoBounty
+  id: BountyRing
+  abstract: true
+
+
+### S ###
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountySoap
+  description: tp-bounty-description-soap
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountySoup
+  description: tp-bounty-description-soup
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountySpear
+  description: tp-bounty-description-spear
+  idPrefix: GLC-TH
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountySyringe
+  description: tp-bounty-description-syringe
+
+
+### T ###
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyTechDisk
+  description: tp-bounty-description-tech-disk
+  idPrefix: NER-III
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyToolbox
+  description: tp-bounty-description-toolbox
+  idPrefix: R-O-B
+
+# New description
+# New prefix
+- type: !PartialOnly cargoBounty
+  id: BountyTrash
+  description: tp-bounty-description-trash
+  idPrefix: TP
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyWarmCloth
+  description: tp-bounty-description-warm-cloth
+
+# New description
+- type: !PartialOnly cargoBounty
+  id: BountyWine
+  description: tp-bounty-description-wine
+  idPrefix: GLCU
