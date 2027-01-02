@@ -1,0 +1,9 @@
+# New price
+- type: !PartialOnly cargoProduct
+  id: CrateVendingMachineRestockClothes
+  cost: 2550
+
+# New price
+- type: !PartialOnly cargoProduct
+  id: CrateVendingMachineRestockTankDispenser
+  cost: 1250
