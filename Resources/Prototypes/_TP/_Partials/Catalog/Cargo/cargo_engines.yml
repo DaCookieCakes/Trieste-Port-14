@@ -1,0 +1,24 @@
+# Disabled
+- type: !PartialOnly cargoProduct
+  id: EngineAmeJar
+  abstract: true
+
+# Disabled
+- type: !PartialOnly cargoProduct
+  id: EngineSingularityGenerator
+  abstract: true
+
+# Disabled
+- type: !PartialOnly cargoProduct
+  id: EngineParticleAccelerator
+  abstract: true
+
+# Disabled
+- type: !PartialOnly cargoProduct
+  id: EngineSolar
+  abstract: true
+
+# Disabled
+- type: !PartialOnly cargoProduct
+  id: EngineTeslaGenerator
+  abstract: true
